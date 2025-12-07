@@ -1,0 +1,8 @@
+opencv-python
+tensorflow
+numpy
+imutils
+pillow
+matplotlib
+scikit-image
+tk

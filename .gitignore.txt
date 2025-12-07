@@ -1,0 +1,25 @@
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+
+# Mac / Windows system files
+.DS_Store
+Thumbs.db
+
+# Images generated during runtime
+*.png
+*.jpg
+*.jpeg
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# TensorFlow model artifacts
+*.pb
+checkpoints/
